@@ -1,5 +1,7 @@
 # 404.directory
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mm-sheng-404-directory-16959406/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mm-sheng-404-directory-16959406)
+
 **Risk preflight for AI Agent actions.**
 
 Before an AI Agent uses a third-party tool, 404.directory checks the available evidence and returns an `allow`, `review`, or `block` decision.
